@@ -1,110 +1,124 @@
-<!--
-  Emad Khan | GitHub Profile README
--->
+ <!-- EMAD KHAN | SOFTWARE ENGINEER -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,100:8E54E9&height=190&section=header&text=Emad%20Khan&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Developer&descAlignY=58&descSize=17" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8E54E9&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Building+Real-World+Applications;Frontend+%26+Software+Development;Always+Learning+Something+New" alt="Typing SVG" />
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-Hi! I'm **Emad Khan**, a Software Engineering student and developer passionate about building useful, modern, and user-friendly software.
-
-- 🎓 Studying Software Engineering.
-- 💻 Focused on JavaScript and frontend development.
-- ⚛️ Working with React.js and modern web technologies.
-- 🚀 Interested in desktop applications and real-world software products.
-- 🌱 Exploring backend development, React Native, and software architecture.
-- 🤝 Open to collaboration and development opportunities.
-
----
-
-## 🛠️ Tech Stack
-
-**Languages & Core Technologies**
-
-<p>
-<img src="https://skillicons.dev/icons?i=js,cpp,html,css" />
-</p>
-
-**Frameworks & Libraries**
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" />
-</p>
-
-**Tools & Platforms**
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,nodejs" />
-</p>
-
----
-
-## 🚀 Featured Repositories
-
-Here are some of my existing public repositories:
-
-| Repository | Link |
-|---|---|
-| Classes & Projects | [classes-projects](https://github.com/emaddkhan/classes-projects) |
-| CodeAlpha Tasks | [codealpha_tasks](https://github.com/emaddkhan/codealpha_tasks) |
-| My Projects | [my-projects](https://github.com/emaddkhan/my-projects) |
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=emaddkhan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emaddkhan&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:09090F,50:171B36,100:4338CA&height=220&section=header&text=EMAD%20KHAN&fontSize=62&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20DEVELOPER&descSize=16&descAlignY=65&animation=fadeIn" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=emaddkhan&theme=tokyonight&hide_border=true" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=650&lines=Building+Software+That+Solves+Real+Problems.;Turning+Ideas+Into+Digital+Products.;Learning+%7C+Building+%7C+Improving." />
 
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=emaddkhan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/emad-khan-38046329b/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<br/>
 
 <a href="https://github.com/emaddkhan">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/emad-khan-38046329b/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
+## `01 / ABOUT ME`
+
+I'm **Emad Khan**, a Software Engineering student passionate about designing and developing practical software solutions.
+
+I enjoy working across the development process — from crafting user interfaces to exploring application architecture and building real-world products.
+
+- 🎓 Software Engineering Student
+- 💻 Frontend & Software Development
+- ⚛️ React.js and JavaScript
+- 🖥️ Exploring Desktop Application Development
+- 🌱 Currently expanding my backend and mobile development skills
+- 🎯 Focused on continuous learning and building meaningful projects
+
+---
+
+## `02 / TECHNOLOGY STACK`
+
 <div align="center">
 
-### 💡 Building. Learning. Improving.
+### Languages
+<img src="https://skillicons.dev/icons?i=js,cpp,html,css" />
 
-<img src="https://komarev.com/ghpvc/?username=emaddkhan&style=flat-square&color=8E54E9&label=PROFILE+VIEWS" />
+### Frameworks & Libraries
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" />
+
+### Development Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,figma" />
+
+</div>
+
+---
+
+## `03 / SELECTED PROJECTS`
+
+<div align="center">
+
+<a href="https://github.com/emaddkhan/classes-projects">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=emaddkhan&repo=classes-projects&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/emaddkhan/codealpha_tasks">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=emaddkhan&repo=codealpha_tasks&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/emaddkhan/my-projects">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=emaddkhan&repo=my-projects&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+---
+
+## `04 / GITHUB ANALYTICS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=emaddkhan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emaddkhan&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=emaddkhan&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## `05 / ACHIEVEMENTS`
+
+<div align="center">
+
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=emaddkhan&theme=algolia&no-frame=true&no-bg=true&margin-w=10&row=1" />
+
+</div>
+
+---
+
+## `06 / CONNECT`
+
+<div align="center">
+
+<a href="https://github.com/emaddkhan">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-18181B?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/emad-khan-38046329b/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=emaddkhan&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS" />
+
+<br/><br/>
+
+**BUILD. LEARN. CREATE. REPEAT.**
+
+<sub>Designed & maintained by Emad Khan</sub>
 
 </div>
