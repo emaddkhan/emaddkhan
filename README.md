@@ -13,7 +13,7 @@
 <a href="https://github.com/emaddkhan">
 <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/in/emad-khan-38046329b/">
+<a href="https://www.linkedin.com/in/emaddkhan/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -111,7 +111,7 @@ I enjoy working across the development process — from crafting user interfaces
 <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-18181B?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://www.linkedin.com/in/emad-khan-38046329b/">
+<a href="https://www.linkedin.com/in/emaddkhan/">
 <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
