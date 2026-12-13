@@ -57,16 +57,20 @@ I enjoy working across the development process — from crafting user interfaces
 
 <div align="center">
 
-<a href="https://github.com/emaddkhan/classes-projects">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=emaddkhan&repo=classes-projects&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/emaddkhan/grocery-pos">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=emaddkhan&repo=grocery-pos&theme=tokyonight&hide_border=true" />
 </a>
 
-<a href="https://github.com/emaddkhan/codealpha_tasks">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=emaddkhan&repo=codealpha_tasks&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/emaddkhan/hrms">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=emaddkhan&repo=hrms&theme=tokyonight&hide_border=true" />
 </a>
 
-<a href="https://github.com/emaddkhan/my-projects">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=emaddkhan&repo=my-projects&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/emaddkhan/tmdb-movie-explorer">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=emaddkhan&repo=tmdb-movie-explorer&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/emaddkhan/TMDB-Android-app-java">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=emaddkhan&repo=TMDB-Android-app-java&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
